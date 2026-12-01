@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <!-- Cookie Consent Script (must load before GA) -->
+    <script src="../cookies.js"></script>
+
+    <!-- Google tag (gtag.js) — same setup as the rest of fluidcastapp.com -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-80XZVYXSQX"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-80XZVYXSQX', { 'anonymize_ip': true, 'allow_google_signals': false });
+    </script>
+    <meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https://www.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://www.google-analytics.com https://analytics.google.com https://www.googletagmanager.com; font-src 'self' https://fonts.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JetMirror Privacy Policy</title>
+    <meta name="description" content="How the JetMirror app for iPhone and iPad handles your data: no account, no analytics SDK, your KVM session stays between your device and your KVM.">
+    <link rel="canonical" href="https://fluidcastapp.com/jetmirror/privacy.html">
+    <meta property="og:title" content="JetMirror Privacy Policy">
+    <meta property="og:description" content="How the JetMirror app for iPhone and iPad handles your data: no account, no analytics SDK, your KVM session stays between your device and your KVM.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://fluidcastapp.com/jetmirror/privacy.html">
+    <meta property="og:site_name" content="FluidCast">
+    <meta property="og:image" content="https://fluidcastapp.com/jetmirror/images/og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="JetMirror app icon next to an iPad showing a remote computer's screen">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="JetMirror Privacy Policy">
+    <meta name="twitter:description" content="How the JetMirror app for iPhone and iPad handles your data: no account, no analytics SDK, your KVM session stays between your device and your KVM.">
+    <meta name="twitter:image" content="https://fluidcastapp.com/jetmirror/images/og.jpg">
+    <link rel="apple-touch-icon" sizes="180x180" href="images/icon-180.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../favicon/favicon-16x16.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="../fluidcast-ds.css">
+    <script>
+      (function() {
+        const saved = localStorage.getItem('theme');
+        const prefersLight = window.matchMedia('(prefers-color-scheme: light)').matches;
+        let theme;
+        if (saved === 'system') { theme = prefersLight ? 'light' : 'dark'; }
+        else if (saved) { theme = saved; }
+        else { theme = prefersLight ? 'light' : 'dark'; }
+        document.documentElement.setAttribute('data-theme', theme);
+        document.documentElement.setAttribute('data-theme-preference', saved || 'system');
+      })();
+    </script>
+    <style>
+      .theme-toggle {
+        appearance: none; -webkit-appearance: none; background: transparent;
+        border: 1px solid var(--border-mid); color: var(--fg);
+        width: 40px; height: 40px; border-radius: var(--radius-lg); cursor: pointer;
+        display: flex; align-items: center; justify-content: center; font-size: 18px; padding: 0;
+        transition: background-color 0.2s, border-color 0.2s;
+      }
+      .theme-toggle:hover { background: var(--overlay); border-color: var(--border-subtle); }
+      .ds-logo img { border-radius: 9px; }
+      .jm-skip { position: absolute; left: -9999px; top: 8px; z-index: 2000; background: var(--elevated); color: var(--fg); padding: 8px 14px; border-radius: var(--radius-md); }
+      .jm-skip:focus { left: 12px; }
+      .jm-footer-note { color: var(--fg3); font-size: 13px; line-height: 1.6; max-width: 720px; margin: 6px auto 0; text-align: center; }
+      .jm-linkbtn { background: none; border: 0; padding: 0; font: inherit; color: inherit; cursor: pointer; text-decoration: none; }
+      .jm-linkbtn:hover { text-decoration: underline; }
+      a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px solid var(--cyan-400); outline-offset: 3px; }
+      .ds-doc .jm-updated { color: var(--fg3); font-style: italic; }
+      .ds-doc .jm-related { font-size: 14px; color: var(--fg3); }
+    </style>
+</head>
+<body>
+    <a class="jm-skip" href="#main">Skip to content</a>
+    <header class="ds-header">
+        <nav class="ds-nav" aria-label="JetMirror">
+            <a href="./" class="ds-logo">
+                <img src="images/icon-180.png" alt="" width="36" height="36">
+                <span>JetMirror</span>
+            </a>
+            <button class="ds-burger" id="burger-menu" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="ds-nav-links" id="nav-links">
+                <li><a href="./#features">Features</a></li>
+                <li><a href="./#pricing">Pricing</a></li>
+                <li><a href="./#faq">FAQ</a></li>
+                <li><a href="privacy.html" aria-current="page">Privacy</a></li>
+                <li><a href="terms.html">Terms</a></li>
+                <li><a href="./#get" class="ds-nav-cta">Coming soon</a></li>
+                <li><button class="theme-toggle" id="theme-toggle" aria-label="Toggle light/dark theme"></button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="ds-doc-wrap">
+      <main id="main" class="ds-doc container">
+        <a href="./" class="back-link">&larr; Back to JetMirror</a>
+<h1>JetMirror Privacy Policy</h1>
+<p class="jm-updated"><em>Last updated: 1 December 2026</em></p>
+<h2>1. Who we are</h2>
+<p>JetMirror ("the App") is made by <strong>Joseph Bishop, a sole trader trading as FluidCast</strong> ("we", "us"). We are the data controller for the limited personal data described below.</p>
+<ul>
+<li>Email: <strong><a href="mailto:info@fluidcastapp.com">info@fluidcastapp.com</a></strong> (please put "JetMirror Privacy" in the subject line)</li>
+</ul>
+<!-- TODO: postal address — deliberately left out until the virtual office is arranged. -->
+<!-- TODO: ICO registration number (data protection fee, Tier 1) — add "ICO registration number: ZB…" here once issued. -->
+
+<p>This policy covers the JetMirror app for iPhone and iPad only. The FluidCast website and the FluidCast podcast app have their own privacy policy at <a href="https://fluidcastapp.com/privacy.html">fluidcastapp.com/privacy.html</a>.</p>
+<h2>About this website</h2>
+<p>These JetMirror pages are part of the fluidcastapp.com website. Like the rest of the site, they use cookies and Google Analytics (with IP anonymisation on and Google signals off) to understand how the site is used. You can accept or reject analytics cookies, and change your choice at any time, using <strong>Cookie preferences</strong> at the bottom of every page. The <a href="../privacy.html">FluidCast Privacy Policy</a> covers the website.</p>
+<p>Website analytics are separate from the App: the JetMirror app itself contains no analytics SDK and doesn't use cookies.</p>
+<h2>2. The short version</h2>
+<ul>
+<li>No account. No advertising. No tracking across apps or websites. No analytics SDK (Firebase/Google Analytics is switched off).</li>
+<li>Your KVM video, keystrokes, mouse input, clipboard and Remote Shell sessions go <strong>directly</strong> between your iPhone/iPad and your KVM. They never pass through our servers — we don't operate any servers for JetMirror.</li>
+<li>Device addresses and passwords stay on your device (passwords in the iOS Keychain).</li>
+<li>We receive <strong>crash reports</strong> through Google Firebase Crashlytics. This happens automatically, to fix bugs and keep the App stable. It is not used for advertising and isn't linked to your identity. Log lines the App adds are scrubbed of addresses, hostnames, credentials and anything you typed. You can object by emailing us (see section 10).</li>
+<li>Purchases and the free trial are handled by <strong>Apple</strong>, and checked through <strong>RevenueCat</strong> using a random ID that isn't tied to your name, email or Apple Account.</li>
+</ul>
+<h2>3. Data that stays on your device</h2>
+<p>JetMirror stores the following <strong>only on your iPhone or iPad</strong>. We cannot see or access it:</p>
+<ul>
+<li>Saved KVM devices: names/labels, IP addresses or hostnames, Tailscale addresses and route preferences. (Wake on LAN entries you create are saved on your KVM, not by us.)</li>
+<li>Device passwords: stored in the iOS Keychain with "this device only" protection, so they are not included in iCloud Keychain sync or transferred to a new device.</li>
+<li>App settings (pointer mode, keyboard layout, etc.).</li>
+<li>A cached copy of your purchase/trial status, so JetMirror can work on a local network without internet.</li>
+</ul>
+<p>Deleting the app removes the saved devices and settings. On some iOS versions, Keychain items can remain after the app is deleted, until the device is erased. To be sure a saved password is removed, use "Forget Password" before deleting the app.</p>
+<h2>4. Your remote session</h2>
+<p>When you connect to a KVM, JetMirror makes a direct network connection (WebRTC and HTTP/WebSocket) to that KVM over your local network or over your own Tailscale network. Video, audio (if any), keystrokes, mouse/touch input, pasted text, clipboard contents, terminal input/output, and any disk images you upload or mount are exchanged <strong>only</strong> between your device and your KVM (and, for "mount from URL", between your KVM and the URL you enter). We do not receive, record or store any of it.</p>
+<p>If you use Tailscale, that connection is provided by Tailscale Inc. under your own Tailscale account and its privacy policy. If you enter a Tailscale auth key in JetMirror, it is sent directly to your KVM and is not stored or logged by the App.</p>
+<h2>5. Data we do receive</h2>
+<h3>5.1 Crash reports — Google Firebase Crashlytics</h3>
+<p>Crash reports and basic performance and diagnostic data are collected automatically through Firebase Crashlytics, so we can fix bugs and keep the App stable. If JetMirror crashes, or hits certain serious errors, a report is sent to Firebase Crashlytics, a service of Google LLC acting as our processor. A report may contain:</p>
+<ul>
+<li>the stack trace and app state at the time of the crash (which part of the App's code was running, and any error message the system produced);</li>
+<li>device model, OS version, app version/build, free memory/disk, orientation and similar technical details;</li>
+<li>two random identifiers created for this installation of the App (a Crashlytics installation ID and a Firebase installation ID). They are not linked to your name, email or Apple Account, and they change if you delete and reinstall the App;</li>
+<li>short diagnostic log lines and error descriptions written by the App. These are <strong>scrubbed on your device before sending</strong> to remove IP addresses, hostnames (including .local and Tailscale names), URLs, passwords, tokens, cookies, network session details, and any keystrokes, pasted text or terminal content;</li>
+<li>basic app-session information collected by Firebase's Sessions component, which Crashlytics uses: when the App was opened or moved to the background, the network connection type, and app and OS version. It is used to group crash reports by session and measure how stable the App is, not to profile you.</li>
+</ul>
+<p>The scrubbing applies to the log lines and error descriptions the App adds. Crash stack traces and system error messages are generated by iOS and are not edited, but they describe the App's code, not your content.</p>
+<p>Google receives your device's IP address when a report is uploaded, as part of the network connection. Firebase Analytics is <strong>switched off</strong> in JetMirror and we do not use Google Analytics in the App.</p>
+<p><strong>No advertising, not linked to you:</strong> crash and diagnostic data is used only to find and fix problems in the App. It is never used for advertising or tracking, and we don't link it to your name, email or Apple Account. Crash reporting is always on in the App; there is no in-app switch. If you object to it, email us (see section 10).</p>
+<p>Purpose and lawful basis: finding and fixing bugs and keeping the App stable. We rely on our legitimate interests (UK GDPR Art. 6(1)(f)). We have weighed this against your interests: the data is technical, uses random IDs, is scrubbed of your content, is kept for a short time, and is never used for advertising. You have the right to object (see section 10).</p>
+<p>Storage on your device: Crashlytics stores its installation IDs and any unsent reports on your device. We do this to detect and fix technical faults in the App you are using.</p>
+<p>Retention: Google keeps Crashlytics crash reports and installation identifiers for 90 days. </p>
+<h3>5.2 Purchases and free trial — Apple and RevenueCat</h3>
+<ul>
+<li><strong>Apple</strong> handles all payments, including the £0 free-trial purchase. We never see your card details, name or Apple Account email. Apple processes this data as an independent controller under its own privacy policy.</li>
+<li><strong>RevenueCat, Inc.</strong> (our processor) checks your purchases so the App knows whether your trial or Pro unlock is active. RevenueCat receives: a random app user ID generated on your device, App Store transaction/receipt data (product, purchase date, transaction IDs, store country), and basic device/app information (OS, app version, and the IP address of the request).</li>
+<li>We can see purchase records in RevenueCat linked only to that random ID and to the App Store transaction IDs. We don't connect them to your name, email or Apple Account. Because a transaction ID can be matched to an Apple receipt, we treat this as personal data and protect it accordingly.</li>
+</ul>
+<p>Purpose and lawful basis: providing the trial and Pro unlock you asked for, including Restore Purchases — performance of a contract (Art. 6(1)(b)); handling refunds and preventing purchase fraud — our legitimate interests (Art. 6(1)(f)).</p>
+<p>Retention: RevenueCat purchase records are kept while you may need Restore Purchases, and in any case we delete a record on request where we can identify it (see section 10). Our tax and accounting records come from Apple's sales reports, which do not identify individual buyers. </p>
+<h3>5.3 Emails to us</h3>
+<p>If you email us, we receive your email address and whatever you choose to send. We use it only to reply and keep it for up to 24 months after the conversation ends. Lawful basis: our legitimate interests in answering you (Art. 6(1)(f)).</p>
+<h2>6. What we don't collect</h2>
+<p>No name, email or account; no location; no contacts, photos or microphone; no advertising identifier (IDFA); no analytics SDK; no cross-app tracking; no sale or sharing of personal data for advertising.</p>
+<p>JetMirror's App Store privacy label states "Data Not Linked to You" for Diagnostics (crash data and performance data) and Purchases (purchase history). "Not linked to you" is Apple's label term: it means we don't connect this data to your identity. It is still personal data under UK law, and this policy applies to it. </p>
+<h2>7. Local network permission</h2>
+<p>iOS asks for Local Network permission so JetMirror can find KVMs via Bonjour and connect to them. This is used only for that purpose and nothing is sent to us.</p>
+<h2>8. Who we share data with</h2>
+<p>Only the processors above (Google, for Firebase Crashlytics, and RevenueCat) and Apple. We may also disclose information if the law requires it. We never sell personal data.</p>
+<h2>9. International transfers</h2>
+<p>Google and RevenueCat may process data in the United States and other countries outside the UK. When personal data leaves the UK we rely on:</p>
+<ul>
+<li><strong>Google LLC:</strong> the UK Extension to the EU–US Data Privacy Framework (the "UK–US data bridge"), as Google is certified to it, and, as a fallback, the EU Standard Contractual Clauses with the UK International Data Transfer Addendum in Google's data processing terms for Firebase;</li>
+<li><strong>RevenueCat, Inc.:</strong> the EU Standard Contractual Clauses with the UK International Data Transfer Addendum, which are built into RevenueCat's Data Processing Addendum.</li>
+</ul>
+<p>You can ask us for more information about these safeguards. </p>
+<h2>10. Your rights</h2>
+<p>Under UK GDPR you have the right to access, correct, erase, restrict or object to processing of your personal data, and to data portability where applicable. Because we hold no account and only random identifiers, we may need you to give us a transaction ID or order ID (shown on your Apple receipt) so we can find a purchase record. Crash reports can't usually be matched to a person, so if you want us to look for or delete crash data, tell us roughly when the crash happened and your device model and app version. Email <a href="mailto:info@fluidcastapp.com">info@fluidcastapp.com</a>. We will reply within one month.</p>
+<p><strong>Right to object:</strong> where we rely on legitimate interests (crash reporting, refunds and fraud prevention, replying to emails), you can object at any time. To object to crash reporting, email <a href="mailto:info@fluidcastapp.com">info@fluidcastapp.com</a> with "JetMirror Privacy" in the subject line. We will stop using any crash data we can identify as yours unless we have compelling legitimate grounds, and you can stop all future collection by uninstalling the App.</p>
+<p>You can also stop all data collection by uninstalling the App.</p>
+<p><strong>Complaints:</strong> if you're unhappy with how we've handled your data, please email us first with "JetMirror Privacy complaint" in the subject line. We'll acknowledge your complaint within 30 days, look into it, and tell you the outcome. You also have the right to complain to the UK Information Commissioner's Office (<a href="https://ico.org.uk">ico.org.uk</a>, 0303 123 1113). If you live in the EU, you can complain to your local data protection authority.</p>
+<h2>11. Children</h2>
+<p>JetMirror is a technical tool and is not directed at children under 13. We do not knowingly collect children's personal data.</p>
+<h2>12. Security</h2>
+<p>Passwords are protected by the iOS Keychain. App log lines are scrubbed on the device before any crash report is uploaded. Connections to RevenueCat and Firebase use TLS. Connections to your KVM use your own local network or Tailscale. Video and audio are encrypted by WebRTC, but other local-network connections to a KVM (HTTP/WebSocket) may not be encrypted unless your KVM is configured for it, so use JetMirror on networks you trust. </p>
+<h2>13. Changes</h2>
+<p>We'll update this page if the App's data handling changes and change the "Last updated" date. Significant changes will also be noted in the App Store release notes.</p>
+<h2>14. Contact</h2>
+<p>Joseph Bishop, trading as FluidCast — <a href="mailto:info@fluidcastapp.com">info@fluidcastapp.com</a></p>
+<!-- TODO: postal address — deliberately left out until the virtual office is arranged. -->
+        <hr>
+        <p class="jm-related">See also: <a href="terms.html">JetMirror Terms of Use</a> · <a href="../privacy.html">FluidCast website privacy policy</a></p>
+      </main>
+    </div>
+
+    <footer id="contact" class="ds-footer">
+        <div class="ds-footer-inner">
+            <div class="ds-footer-brand">
+                <img src="images/icon-180.png" alt="" width="36" height="36">
+                <span>JetMirror</span>
+            </div>
+            <div class="ds-footer-links">
+                <a href="./">JetMirror</a>
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="terms.html">Terms of Use</a>
+                <a href="mailto:info@fluidcastapp.com?subject=JetMirror%20support">Support</a>
+                <button type="button" class="jm-linkbtn" onclick="window.cookieConsent &amp;&amp; (window.cookieConsent.showDialog(), window.cookieConsent.openPreferences())">Cookie preferences</button>
+                <a href="../">FluidCast</a>
+            </div>
+            <p class="ds-footer-copy">&copy; 2026 Joseph Bishop, trading as FluidCast. All rights reserved.</p>
+            <p class="ds-footer-copy">Contact: <a href="mailto:info@fluidcastapp.com">info@fluidcastapp.com</a></p>
+            <p class="jm-footer-note">JetMirror is an independent app. It is not affiliated with, endorsed by or sponsored by JetKVM. JetKVM is a trademark of its respective owner and is used only to describe compatibility. Apple, iPhone and iPad are trademarks of Apple Inc. Tailscale is a trademark of Tailscale Inc.</p>
+        </div>
+    </footer>
+
+    <!-- Cookie Consent Dialog -->
+
+    <div id="cookie-consent-dialog">
+      <div class="cookie-consent-box">
+        <div id="cookie-content" class="cookie-content">
+          <h2 class="cookie-title">Cookie Preferences</h2>
+          <p class="cookie-description">
+            We use cookies and similar technologies to ensure you get the best experience on our website. 
+            Please review our <a href="/privacy.html" target="_blank">privacy policy</a> and 
+            <a href="/terms.html" target="_blank">terms of service</a> for more information.
+          </p>
+
+
+          <div class="cookie-buttons">
+            <button class="cookie-btn cookie-btn-reject" onclick="window.cookieConsent.rejectAll()">
+              Reject All
+            </button>
+            <button class="cookie-btn cookie-btn-settings" onclick="window.cookieConsent.openPreferences()">
+              Preferences
+            </button>
+            <button class="cookie-btn cookie-btn-accept" onclick="window.cookieConsent.acceptAll()">
+              Accept All
+            </button>
+          </div>
+        </div>
+
+        <div id="cookie-preferences" class="cookie-preferences">
+          <button class="cookie-back-btn" onclick="window.cookieConsent.closePreferences()">Back</button>
+          <h2 class="cookie-title">Cookie Preferences</h2>
+          <p class="cookie-description">
+            Manage your cookie preferences below. Essential cookies are always enabled as they are necessary for the website to function.
+          </p>
+
+          <div style="margin-bottom: 28px;">
+            <div class="cookie-toggle">
+              <input type="checkbox" disabled checked>
+              <label style="cursor: default;">Essential Cookies</label>
+            </div>
+            <div class="cookie-toggle-description">
+              Required for the website to function properly. Cannot be disabled.
+            </div>
+
+            <div class="cookie-toggle">
+              <input type="checkbox" id="cookie-analytics">
+              <label for="cookie-analytics">Analytics & Performance</label>
+            </div>
+            <div class="cookie-toggle-description">
+              Help us improve by understanding how you interact with our site using Google Analytics.
+            </div>
+
+            <div class="cookie-toggle">
+              <input type="checkbox" id="cookie-marketing">
+              <label for="cookie-marketing">Marketing</label>
+            </div>
+            <div class="cookie-toggle-description">
+              Used to deliver personalized advertisements and track campaign effectiveness.
+            </div>
+          </div>
+
+          <div class="cookie-buttons">
+            <button class="cookie-btn cookie-btn-reject" onclick="window.cookieConsent.rejectAll()">
+              Reject All
+            </button>
+            <button class="cookie-btn cookie-btn-save" onclick="window.cookieConsent.savePreferences()">
+              Save Preferences
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <script>
+      (function() {
+        const toggle = document.getElementById('theme-toggle');
+        const html = document.documentElement;
+        const mq = window.matchMedia('(prefers-color-scheme: light)');
+        function updateIcon() {
+          const p = html.getAttribute('data-theme-preference');
+          toggle.textContent = p === 'system' ? '🌓' : (p === 'light' ? '☀️' : '🌙');
+          toggle.title = 'Theme: ' + (p === 'system' ? 'System (auto)' : p);
+        }
+        function applyTheme(p) {
+          html.setAttribute('data-theme-preference', p);
+          if (p === 'system') { html.setAttribute('data-theme', mq.matches ? 'light' : 'dark'); localStorage.removeItem('theme'); }
+          else { html.setAttribute('data-theme', p); localStorage.setItem('theme', p); }
+          updateIcon();
+        }
+        toggle.addEventListener('click', function() {
+          const c = html.getAttribute('data-theme-preference');
+          applyTheme(c === 'dark' ? 'light' : (c === 'light' ? 'system' : 'dark'));
+        });
+        mq.addEventListener('change', function(e) {
+          if (html.getAttribute('data-theme-preference') === 'system') html.setAttribute('data-theme', e.matches ? 'light' : 'dark');
+        });
+        updateIcon();
+
+        const burger = document.getElementById('burger-menu');
+        const links = document.getElementById('nav-links');
+        function setMenu(open) {
+          burger.classList.toggle('active', open); links.classList.toggle('active', open);
+          burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+        }
+        burger.addEventListener('click', function() { setMenu(!links.classList.contains('active')); });
+        links.querySelectorAll('a').forEach(function(a) { a.addEventListener('click', function() { setMenu(false); }); });
+      })();
+    </script>
+</body>
+</html>

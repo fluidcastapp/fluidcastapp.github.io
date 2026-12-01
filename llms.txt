@@ -50,3 +50,13 @@ Prices below are the UK prices shown on fluidcastapp.com. App Store, Google Play
 
 - [r/fluidcast](https://www.reddit.com/r/fluidcast): the FluidCast subreddit.
 - [News on Medium](https://medium.com/@fluidcastapp)
+
+## JetMirror (separate app by the same developer)
+
+JetMirror is a separate iPhone and iPad app from FluidCast's developer, Joseph Bishop. It remotely controls JetKVM IP-KVM devices over a local network or Tailscale: live video, touch and trackpad-style pointer, on-screen and hardware keyboard, paste as keystrokes, ATX power control, Wake on LAN, virtual media and Remote Shell (needs a companion service on the remote computer). It has no account and no analytics SDK; video and input go directly between the device and the KVM. Requires iOS/iPadOS 17 or later. Tested on JetKVM Mini W with firmware 0.5.22. JetMirror is not affiliated with or endorsed by JetKVM.
+
+Pricing: 7-day free trial (a £0 in-app purchase that never auto-charges, one per Apple Account), then JetMirror Pro, a one-time £4.99 purchase (UK price; no subscription). There is no free version after the trial. JetMirror is not yet available on the App Store.
+
+- JetMirror: https://fluidcastapp.com/jetmirror/
+- JetMirror Privacy Policy: https://fluidcastapp.com/jetmirror/privacy.html
+- JetMirror Terms of Use: https://fluidcastapp.com/jetmirror/terms.html
