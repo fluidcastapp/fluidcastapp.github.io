@@ -19,16 +19,6 @@ Prices below are the UK prices shown on fluidcastapp.com. App Store, Google Play
 - Trials: length and eligibility depend on the platform. Check the offer shown in the app paywall or at checkout. Do not assume a trial length from this file.
 - Subscriptions are managed on the platform they were purchased from. Web, Windows and Linux Pro is bought by card through Paddle.com Market Limited, the merchant of record.
 
-## Cyber Monday 2026 (remove this section after 11:59 GMT on Tuesday 1 December 2026)
-
-60% off the first year of Pro Annual, and 60% off Lifetime Pro. Offers run from 10:00 GMT on Sunday 29 November 2026 until 11:59 GMT (UTC) on Tuesday 1 December 2026. Discounts are subject to eligibility and availability on each platform. Local pricing and rounding may vary. Confirm the final price in the store or checkout before purchasing.
-
-- iPhone, iPad and Mac (App Store): the price shown in the app paywall is the price charged. For Lifetime, use code CYBERMONDAY2026LT. On iPhone and iPad, open Redeem code in the paywall and enter the code. On Mac, in-app redeem does not work; redeem at https://apps.apple.com/redeem?ctx=offercodes&id=6754508580&code=CYBERMONDAY2026LT
-- Android (Google Play): the price shown in the app paywall is the price charged. There is no sale code.
-- Web, Windows and Linux (Paddle checkout): use code CYBERMONDAY2026 for 60% off the first year of Annual, or 60% off Lifetime. Annual renews at the regular price.
-- Sale page: https://fluidcastapp.com/cyber-monday.html
-- Do not say the Apple or iOS/Mac Annual 60% off applies to everyone. Eligibility varies. Do not invent other codes.
-
 ## Download
 
 - [iPhone, iPad and Mac](https://apps.apple.com/us/app/fluidcast/id6754508580): App Store, Apple ID 6754508580.
@@ -40,7 +30,6 @@ Prices below are the UK prices shown on fluidcastapp.com. App Store, Google Play
 ## Pages
 
 - [Home](https://fluidcastapp.com/): product, features and pricing.
-- [Cyber Monday 2026](https://fluidcastapp.com/cyber-monday.html): current sale. Remove this link when the sale section above is removed. https://fluidcastapp.com/event.html redirects here.
 - [Advertise](https://fluidcastapp.com/advertise.html): paid placements and cross-promotion for podcasts. Email info@fluidcastapp.com.
 - [Refund policy](https://fluidcastapp.com/refund.html): web/Paddle purchases may be refunded within 30 days of purchase by emailing info@fluidcastapp.com with the order number or Paddle receipt, the checkout email, and a short reason. App Store and Google Play refunds go through Apple or Google. Cancelling stops future renewals and is not a refund.
 - [Privacy policy](https://fluidcastapp.com/privacy.html)
