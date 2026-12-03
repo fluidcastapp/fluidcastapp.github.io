@@ -17,10 +17,10 @@
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>JetMirror Privacy Policy</title>
-    <meta name="description" content="How the JetMirror app for iPhone and iPad handles your data: no account, no analytics SDK, your KVM session stays between your device and your KVM.">
+    <meta name="description" content="How the JetMirror app for iPhone and iPad handles your data: no JetMirror account, no analytics SDK, and your KVM session never goes through our servers. Optional JetKVM Cloud sign-in is available.">
     <link rel="canonical" href="https://fluidcastapp.com/jetmirror/privacy.html">
     <meta property="og:title" content="JetMirror Privacy Policy">
-    <meta property="og:description" content="How the JetMirror app for iPhone and iPad handles your data: no account, no analytics SDK, your KVM session stays between your device and your KVM.">
+    <meta property="og:description" content="How the JetMirror app for iPhone and iPad handles your data: no JetMirror account, no analytics SDK, and your KVM session never goes through our servers. Optional JetKVM Cloud sign-in is available.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://fluidcastapp.com/jetmirror/privacy.html">
     <meta property="og:site_name" content="FluidCast">
@@ -30,7 +30,7 @@
     <meta property="og:image:alt" content="JetMirror app icon next to an iPad showing a remote computer's screen">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="JetMirror Privacy Policy">
-    <meta name="twitter:description" content="How the JetMirror app for iPhone and iPad handles your data: no account, no analytics SDK, your KVM session stays between your device and your KVM.">
+    <meta name="twitter:description" content="How the JetMirror app for iPhone and iPad handles your data: no JetMirror account, no analytics SDK, and your KVM session never goes through our servers. Optional JetKVM Cloud sign-in is available.">
     <meta name="twitter:image" content="https://fluidcastapp.com/jetmirror/images/og.jpg">
     <link rel="apple-touch-icon" sizes="180x180" href="images/icon-180.png">
     <link rel="icon" type="image/png" sizes="32x32" href="../favicon/favicon-32x32.png">
@@ -97,9 +97,9 @@
       <main id="main" class="ds-doc container">
         <a href="./" class="back-link">&larr; Back to JetMirror</a>
 <h1>JetMirror Privacy Policy</h1>
-<p class="jm-updated"><em>Last updated: 1 December 2026</em></p>
+<p class="jm-updated"><em>Last updated: 3 December 2026</em></p>
 <h2>1. Who we are</h2>
-<p>JetMirror ("the App") is made by <strong>Joseph Bishop, a sole trader trading as FluidCast</strong> ("we", "us"). We are the data controller for the limited personal data described below.</p>
+<p>JetMirror ("the App") is made by <strong>Joseph Bishop, a sole trader trading as FluidCast</strong> ("we", "us"). We are the data controller for crash reports, purchase records and any emails you send us, as described below. We are not the controller of JetKVM Cloud or of Google sign-in. If you choose to sign in, JetKVM and, if you use it, Google are independent controllers of that account and of the data they process to provide their service. We never receive your JetKVM Cloud or Google password, and we cannot see your Cloud session.</p>
 <ul>
 <li>Email: <strong><a href="mailto:info@fluidcastapp.com">info@fluidcastapp.com</a></strong> (please put "JetMirror Privacy" in the subject line)</li>
 </ul>
@@ -109,11 +109,12 @@
 <p>This policy covers the JetMirror app for iPhone and iPad only. The FluidCast website and the FluidCast podcast app have their own privacy policy at <a href="https://fluidcastapp.com/privacy.html">fluidcastapp.com/privacy.html</a>.</p>
 <h2>About this website</h2>
 <p>These JetMirror pages are part of the fluidcastapp.com website. Like the rest of the site, they use cookies and Google Analytics (with IP anonymisation on and Google signals off) to understand how the site is used. You can accept or reject analytics cookies, and change your choice at any time, using <strong>Cookie preferences</strong> at the bottom of every page. The <a href="../privacy.html">FluidCast Privacy Policy</a> covers the website.</p>
-<p>Website analytics are separate from the App: the JetMirror app itself contains no analytics SDK and doesn't use cookies.</p>
+<p>Website analytics are separate from the App. The JetMirror app itself contains no analytics SDK. It does not use cookies unless you sign in to JetKVM Cloud, in which case a session cookie is stored on your device as described in section 5.4.</p>
 <h2>2. The short version</h2>
 <ul>
-<li>No account. No advertising. No tracking across apps or websites. No analytics SDK (Firebase/Google Analytics is switched off).</li>
-<li>Your KVM video, keystrokes, mouse input, clipboard and Remote Shell sessions go <strong>directly</strong> between your iPhone/iPad and your KVM. They never pass through our servers — we don't operate any servers for JetMirror.</li>
+<li>No JetMirror account, and no sign-up with us. No advertising. No tracking across apps or websites. No analytics SDK (Firebase/Google Analytics is switched off).</li>
+<li>You can optionally sign in to JetKVM Cloud (with a JetKVM Cloud or Google account) to reach a Cloud-adopted KVM when you are away. That sign-in and the Cloud connection are provided by JetKVM (and Google, if you use it), not by us. You can turn the Cloud feature off in Settings &rarr; Advanced.</li>
+<li>Your KVM video, keystrokes, mouse input, clipboard and Remote Shell sessions never pass through our servers — we don't operate any servers for JetMirror. On your local network or your own Tailscale network they go between your iPhone or iPad and your KVM. If you use JetKVM Cloud, signalling (and, if needed, a relay of the video) may go through JetKVM Cloud and its relay service.</li>
 <li>Device addresses and passwords stay on your device (passwords in the iOS Keychain).</li>
 <li>We receive <strong>crash reports</strong> through Google Firebase Crashlytics. This happens automatically, to fix bugs and keep the App stable. It is not used for advertising and isn't linked to your identity. Log lines the App adds are scrubbed of addresses, hostnames, credentials and anything you typed. You can object by emailing us (see section 10).</li>
 <li>Purchases and the free trial are handled by <strong>Apple</strong>, and checked through <strong>RevenueCat</strong> using a random ID that isn't tied to your name, email or Apple Account.</li>
@@ -125,10 +126,12 @@
 <li>Device passwords: stored in the iOS Keychain with "this device only" protection, so they are not included in iCloud Keychain sync or transferred to a new device.</li>
 <li>App settings (pointer mode, keyboard layout, etc.).</li>
 <li>A cached copy of your purchase/trial status, so JetMirror can work on a local network without internet.</li>
+<li>If you sign in to JetKVM Cloud: the session cookies (<code>session</code> and <code>session.sig</code>) in the iOS Keychain, with "this device only" protection, and any custom Cloud addresses you have entered. We cannot see or access them.</li>
 </ul>
 <p>Deleting the app removes the saved devices and settings. On some iOS versions, Keychain items can remain after the app is deleted, until the device is erased. To be sure a saved password is removed, use "Forget Password" before deleting the app.</p>
 <h2>4. Your remote session</h2>
-<p>When you connect to a KVM, JetMirror makes a direct network connection (WebRTC and HTTP/WebSocket) to that KVM over your local network or over your own Tailscale network. Video, audio (if any), keystrokes, mouse/touch input, pasted text, clipboard contents, terminal input/output, and any disk images you upload or mount are exchanged <strong>only</strong> between your device and your KVM (and, for "mount from URL", between your KVM and the URL you enter). We do not receive, record or store any of it.</p>
+<p>When you connect over your local network or your own Tailscale network, JetMirror makes a direct network connection (WebRTC and HTTP/WebSocket) to that KVM. Video, audio (if any), keystrokes, mouse/touch input, pasted text, clipboard contents, terminal input/output, and any disk images you upload or mount are exchanged only between your device and your KVM (and, for "mount from URL", between your KVM and the URL you enter). We do not receive, record or store any of it.</p>
+<p>If you sign in to JetKVM Cloud and connect that way, JetMirror uses JetKVM Cloud to list your Cloud devices and to set up the session (signalling). The live video and input are still encrypted with WebRTC. They go to your KVM where they can, but they may be relayed through a relay service that JetKVM Cloud provides if a direct path is not available. We do not receive, record or store the video or input. JetKVM Cloud, and any relay service, may see connection data such as IP addresses, and the relay may carry the encrypted media. Their privacy policies apply.</p>
 <p>If you use Tailscale, that connection is provided by Tailscale Inc. under your own Tailscale account and its privacy policy. If you enter a Tailscale auth key in JetMirror, it is sent directly to your KVM and is not stored or logged by the App.</p>
 <h2>5. Data we do receive</h2>
 <h3>5.1 Crash reports — Google Firebase Crashlytics</h3>
@@ -156,13 +159,31 @@
 <p>Retention: RevenueCat purchase records are kept while you may need Restore Purchases, and in any case we delete a record on request where we can identify it (see section 10). Our tax and accounting records come from Apple's sales reports, which do not identify individual buyers. </p>
 <h3>5.3 Emails to us</h3>
 <p>If you email us, we receive your email address and whatever you choose to send. We use it only to reply and keep it for up to 24 months after the conversation ends. Lawful basis: our legitimate interests in answering you (Art. 6(1)(f)).</p>
+<h3>5.4 Optional JetKVM Cloud sign-in</h3>
+<p>JetKVM Cloud is optional. The feature is available in Settings (it is on when you first install or update, and you can turn it off in Settings &rarr; Advanced), but nothing is sent to JetKVM Cloud until you tap "Sign in with JetKVM Cloud" and complete sign-in.</p>
+<p>If you do sign in:</p>
+<ul>
+<li>Sign-in happens in an in-app browser window on JetKVM's site (default app.jetkvm.com) and, if you use a Google account, on Google's sign-in pages. That window has its own store, separate from Safari. If a particular Cloud supports it, the App can instead complete sign-in with a one-time code. We do not see your password.</li>
+<li>After you have signed in, the App reads the <code>session</code> and <code>session.sig</code> cookies for your Cloud API host (default api.jetkvm.com) and stores them in the Keychain on this device only. The session cookie may include a sign-in token issued by Google; the App reads only the expiry time from it, to show "Signed in until …". Those cookies never leave the device except to be sent back to the same Cloud you signed in to.</li>
+<li>While you are signed in, the App calls that Cloud API to list your devices, to obtain connection details (which may include short-lived TURN credentials), to set up the live session, and to sign you out. Custom API or site addresses you enter are saved in the App's settings on the device.</li>
+<li>Sign out posts a sign-out request to the Cloud, deletes the Keychain item, and wipes the in-app browser store.</li>
+</ul>
+<p>We do not receive this data. JetKVM is the controller of your Cloud account, the device list (including names you have given your KVMs), session data and signalling. Google is the controller of your Google account if you use it to sign in. A relay service processes the relay as part of JetKVM's service. Their terms and privacy policies apply. You can read JetKVM's policy on their site, and Google's at <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</p>
+<p>The App stores the session cookies on your device, and sends them to the Cloud you chose, only to provide the connection you asked for (UK GDPR Art. 6(1)(b)). Storing and reading those cookies is strictly necessary for that service, so a separate cookie consent is not required (Privacy and Electronic Communications Regulations 2003, regulation 6 and Schedule A1, paragraph 4).</p>
+<p>If you use JetKVM Cloud or Google, they may process your data in the United States or other countries outside the UK, under their own transfer safeguards. That transfer is theirs, not ours.</p>
 <h2>6. What we don't collect</h2>
-<p>No name, email or account; no location; no contacts, photos or microphone; no advertising identifier (IDFA); no analytics SDK; no cross-app tracking; no sale or sharing of personal data for advertising.</p>
-<p>JetMirror's App Store privacy label states "Data Not Linked to You" for Diagnostics (crash data, performance data and other diagnostic data) and Purchases (purchase history). "Not linked to you" is Apple's label term: it means we don't connect this data to your identity. It is still personal data under UK law, and this policy applies to it. </p>
+<p>We don't collect your name or email for a JetMirror account; we don't use location, contacts, photos or the microphone; we don't use the advertising identifier (IDFA); we don't include an analytics SDK; we don't track you across apps; and we don't sell or share personal data for advertising.</p>
+<p>If you sign in to JetKVM Cloud, JetKVM (and Google, if you use it) process your account email and identifiers, and your device names, as described in section 5.4. That is their processing, not data we receive.</p>
+<p>JetMirror's App Store privacy label states:</p>
+<ul>
+<li>"Data Not Linked to You" for Diagnostics (crash data, performance data and other diagnostic data), Purchases (purchase history) and Usage Data (product interaction: when the App is opened or moved to the background);</li>
+<li>"Data Linked to You" for Contact Info (email address), Identifiers (user ID) and User Content (other user-generated content: the names of your Cloud devices), only if you sign in to JetKVM Cloud.</li>
+</ul>
+<p>"Linked" and "not linked" are Apple's label terms. This data is still personal data under UK law where it is personal data, and this policy applies to it.</p>
 <h2>7. Local network permission</h2>
 <p>iOS asks for Local Network permission so JetMirror can find KVMs via Bonjour and connect to them. This is used only for that purpose and nothing is sent to us.</p>
 <h2>8. Who we share data with</h2>
-<p>Only the processors above (Google, for Firebase Crashlytics, and RevenueCat) and Apple. We may also disclose information if the law requires it. We never sell personal data.</p>
+<p>For crash reports and purchases, only the processors above (Google, for Firebase Crashlytics, and RevenueCat) and Apple. If you sign in to JetKVM Cloud, the App sends your session and connection requests to JetKVM Cloud, and related data may be processed by Google (sign-in) and by a relay service, as independent providers of that service — not as our processors. We may also disclose information if the law requires it. We never sell personal data.</p>
 <h2>9. International transfers</h2>
 <p>Google and RevenueCat may process data in the United States and other countries outside the UK. When personal data leaves the UK we rely on:</p>
 <ul>
@@ -171,13 +192,13 @@
 </ul>
 <p>You can ask us for more information about these safeguards. </p>
 <h2>10. Your rights</h2>
-<p>Under UK GDPR you have the right to access, correct, erase, restrict or object to processing of your personal data, and to data portability where applicable. Because we hold no account and only random identifiers, we may need you to give us a transaction ID or order ID (shown on your Apple receipt) so we can find a purchase record. Crash reports can't usually be matched to a person, so if you want us to look for or delete crash data, tell us roughly when the crash happened and your device model and app version. Email <a href="mailto:info@fluidcastapp.com">info@fluidcastapp.com</a>. We will reply within one month.</p>
+<p>Under UK GDPR you have the right to access, correct, erase, restrict or object to processing of your personal data, and to data portability where applicable. Because we hold no JetMirror account and, unless you have emailed us, only random identifiers for crash reports and purchases, we may need you to give us a transaction ID or order ID (shown on your Apple receipt) so we can find a purchase record. Crash reports can't usually be matched to a person, so if you want us to look for or delete crash data, tell us roughly when the crash happened and your device model and app version. Email <a href="mailto:info@fluidcastapp.com">info@fluidcastapp.com</a>. We will reply within one month.</p>
 <p><strong>Right to object:</strong> where we rely on legitimate interests (crash reporting, refunds and fraud prevention, replying to emails), you can object at any time. To object to crash reporting, email <a href="mailto:info@fluidcastapp.com">info@fluidcastapp.com</a> with "JetMirror Privacy" in the subject line. We will stop using any crash data we can identify as yours unless we have compelling legitimate grounds, and you can stop all future collection by uninstalling the App.</p>
 <p><strong>Complaints:</strong> if you're unhappy with how we've handled your data, please email us first with "JetMirror Privacy complaint" in the subject line. We'll acknowledge your complaint within 30 days, look into it, and tell you the outcome. You also have the right to complain to the UK Information Commissioner's Office (<a href="https://ico.org.uk">ico.org.uk</a>, 0303 123 1113). If you live in the EU, you can complain to your local data protection authority.</p>
 <h2>11. Children</h2>
 <p>JetMirror is a technical tool and is not directed at children under 13. We do not knowingly collect children's personal data.</p>
 <h2>12. Security</h2>
-<p>Passwords are protected by the iOS Keychain. App log lines are scrubbed on the device before any crash report is uploaded. Connections to RevenueCat and Firebase use TLS. Connections to your KVM use your own local network or Tailscale. Video and audio are encrypted by WebRTC, but other local-network connections to a KVM (HTTP/WebSocket) may not be encrypted unless your KVM is configured for it, so use JetMirror on networks you trust. </p>
+<p>Passwords are protected by the iOS Keychain. App log lines are scrubbed on the device before any crash report is uploaded. Connections to RevenueCat and Firebase use TLS. Connections to your KVM use your own local network, Tailscale, or, if you choose it, JetKVM Cloud. Video and audio are encrypted by WebRTC, including when a TURN relay is used. Other local-network connections to a KVM (HTTP/WebSocket) may not be encrypted unless your KVM is configured for it, so use JetMirror on networks you trust. Cloud session cookies are stored in the iOS Keychain on this device only. </p>
 <h2>13. Changes</h2>
 <p>We'll update this page if the App's data handling changes and change the "Last updated" date. Significant changes will also be noted in the App Store release notes.</p>
 <h2>14. Contact</h2>
