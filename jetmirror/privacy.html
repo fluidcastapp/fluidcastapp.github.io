@@ -17,10 +17,10 @@
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>JetMirror Privacy Policy</title>
-    <meta name="description" content="How the JetMirror app for iPhone and iPad handles your data: no JetMirror account, no analytics SDK, and your KVM session never goes through our servers. Optional JetKVM Cloud sign-in is available.">
+    <meta name="description" content="How the JetMirror app for iPhone and iPad handles your data: no JetMirror account, no analytics SDK, and your remote sessions never go through our servers. Optional iCloud Sync and JetKVM Cloud sign-in are available.">
     <link rel="canonical" href="https://fluidcastapp.com/jetmirror/privacy.html">
     <meta property="og:title" content="JetMirror Privacy Policy">
-    <meta property="og:description" content="How the JetMirror app for iPhone and iPad handles your data: no JetMirror account, no analytics SDK, and your KVM session never goes through our servers. Optional JetKVM Cloud sign-in is available.">
+    <meta property="og:description" content="How the JetMirror app for iPhone and iPad handles your data: no JetMirror account, no analytics SDK, and your remote sessions never go through our servers. Optional iCloud Sync and JetKVM Cloud sign-in are available.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://fluidcastapp.com/jetmirror/privacy.html">
     <meta property="og:site_name" content="FluidCast">
@@ -30,7 +30,7 @@
     <meta property="og:image:alt" content="JetMirror app icon next to an iPad showing a remote computer's screen">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="JetMirror Privacy Policy">
-    <meta name="twitter:description" content="How the JetMirror app for iPhone and iPad handles your data: no JetMirror account, no analytics SDK, and your KVM session never goes through our servers. Optional JetKVM Cloud sign-in is available.">
+    <meta name="twitter:description" content="How the JetMirror app for iPhone and iPad handles your data: no JetMirror account, no analytics SDK, and your remote sessions never go through our servers. Optional iCloud Sync and JetKVM Cloud sign-in are available.">
     <meta name="twitter:image" content="https://fluidcastapp.com/jetmirror/images/og.jpg">
     <link rel="apple-touch-icon" sizes="180x180" href="images/icon-180.png">
     <link rel="icon" type="image/png" sizes="32x32" href="../favicon/favicon-32x32.png">
@@ -97,7 +97,7 @@
       <main id="main" class="ds-doc container">
         <a href="./" class="back-link">&larr; Back to JetMirror</a>
 <h1>JetMirror Privacy Policy</h1>
-<p class="jm-updated"><em>Last updated: 3 December 2026</em></p>
+<p class="jm-updated"><em>Last updated: 13 December 2026</em></p>
 <h2>1. Who we are</h2>
 <p>JetMirror ("the App") is made by <strong>Joseph Bishop, a sole trader trading as FluidCast</strong> ("we", "us"). We are the data controller for crash reports, purchase records and any emails you send us, as described below. We are not the controller of JetKVM Cloud or of Google sign-in. If you choose to sign in, JetKVM and, if you use it, Google are independent controllers of that account and of the data they process to provide their service. We never receive your JetKVM Cloud or Google password, and we cannot see your Cloud session.</p>
 <ul>
@@ -114,23 +114,25 @@
 <ul>
 <li>No JetMirror account, and no sign-up with us. No advertising. No tracking across apps or websites. No analytics SDK (Firebase/Google Analytics is switched off).</li>
 <li>You can optionally sign in to JetKVM Cloud (with a JetKVM Cloud or Google account) to reach a Cloud-adopted KVM when you are away. That sign-in and the Cloud connection are provided by JetKVM (and Google, if you use it), not by us. You can turn the Cloud feature off in Settings &rarr; Advanced.</li>
-<li>Your KVM video, keystrokes, mouse input, clipboard and Remote Shell sessions never pass through our servers — we don't operate any servers for JetMirror. On your local network or your own Tailscale network they go between your iPhone or iPad and your KVM. If you use JetKVM Cloud, signalling (and, if needed, a relay of the video) may go through JetKVM Cloud and its relay service.</li>
-<li>Device addresses and passwords stay on your device (passwords in the iOS Keychain).</li>
+<li>Remote KVM, Windows RDP, VNC, and Wake-on-LAN connections are made directly between your device and your servers on your local network or VPN (such as Tailscale). Your video, keystrokes, mouse input, clipboard and Remote Shell sessions never pass through our servers — we don't operate any servers for JetMirror. If you use JetKVM Cloud, signalling (and, if needed, a relay of the video) may go through JetKVM Cloud and its relay service.</li>
+<li>Device addresses and passwords stay on your device by default (passwords in the iOS Keychain). If you enable <strong>iCloud Sync</strong>, your saved server addresses, routes, and input preferences are stored in your private Apple iCloud account using iCloud Key-Value Storage (and optional iCloud Keychain for saved device passwords). FluidCast never has access to this data.</li>
 <li>We receive <strong>crash reports</strong> through Google Firebase Crashlytics. This happens automatically, to fix bugs and keep the App stable. It is not used for advertising and isn't linked to your identity. Log lines the App adds are scrubbed of addresses, hostnames, credentials and anything you typed. You can object by emailing us (see section 10).</li>
 <li>Purchases and the free trial are handled by <strong>Apple</strong>, and checked through <strong>RevenueCat</strong> using a random ID that isn't tied to your name, email or Apple Account.</li>
 </ul>
-<h2>3. Data that stays on your device</h2>
-<p>JetMirror stores the following <strong>only on your iPhone or iPad</strong>. We cannot see or access it:</p>
+<h2>3. Data that stays on your device (and optional iCloud Sync)</h2>
+<p>By default, JetMirror stores the following <strong>only on your iPhone or iPad</strong>. We cannot see or access it:</p>
 <ul>
-<li>Saved KVM devices: names/labels, IP addresses or hostnames, Tailscale addresses and route preferences. (Wake on LAN entries you create are saved on your KVM, not by us.)</li>
-<li>Device passwords: stored in the iOS Keychain with "this device only" protection, so they are not included in iCloud Keychain sync or transferred to a new device.</li>
-<li>App settings (pointer mode, keyboard layout, etc.).</li>
+<li>Saved servers (remote KVM, Windows RDP, and VNC): names/labels, IP addresses or hostnames, Tailscale/VPN addresses, route preferences, and Wake-on-LAN details.</li>
+<li>Device passwords: stored in the iOS Keychain with "this device only" protection by default, so they are not included in iCloud Keychain sync or transferred to a new device unless you opt in to iCloud Keychain for saved device passwords.</li>
+<li>App settings and input preferences (pointer mode, keyboard layout, etc.).</li>
 <li>A cached copy of your purchase/trial status, so JetMirror can work on a local network without internet.</li>
 <li>If you sign in to JetKVM Cloud: the session cookies (<code>session</code> and <code>session.sig</code>) in the iOS Keychain, with "this device only" protection, and any custom Cloud addresses you have entered. We cannot see or access them.</li>
 </ul>
-<p>Deleting the app removes the saved devices and settings. On some iOS versions, Keychain items can remain after the app is deleted, until the device is erased. To be sure a saved password is removed, use "Forget Password" before deleting the app.</p>
+<p><strong>iCloud Sync &amp; Local Network Connections:</strong> If you enable iCloud Sync, your saved server addresses, routes, and input preferences are stored in your private Apple iCloud account using iCloud Key-Value Storage (and optional iCloud Keychain for saved passwords). FluidCast never has access to this data. Remote KVM, RDP, VNC, and Wake-on-LAN connections are made directly between your device and your servers on your local network or VPN.</p>
+<p>Apple processes iCloud data as an independent controller under its own privacy policy, and it is not sent to us. JetKVM Cloud session cookies always stay on this device only and are not synced via iCloud.</p>
+<p>Deleting the app removes the local copy of saved servers and settings. On some iOS versions, Keychain items can remain after the app is deleted, until the device is erased. To be sure a saved password is removed, use "Forget Password" before deleting the app.</p>
 <h2>4. Your remote session</h2>
-<p>When you connect over your local network or your own Tailscale network, JetMirror makes a direct network connection (WebRTC and HTTP/WebSocket) to that KVM. Video, audio (if any), keystrokes, mouse/touch input, pasted text, clipboard contents, terminal input/output, and any disk images you upload or mount are exchanged only between your device and your KVM (and, for "mount from URL", between your KVM and the URL you enter). We do not receive, record or store any of it.</p>
+<p>When you connect over your local network or VPN (including Tailscale), remote KVM, Windows RDP, VNC, and Wake-on-LAN connections are made directly between your device and your servers (using WebRTC and HTTP/WebSocket for KVM, RDP for Windows remote desktop, VNC for screen sharing, and Wake-on-LAN packets). Video, audio (if any), keystrokes, mouse/touch input, pasted text, clipboard contents, terminal input/output, and any disk images you upload or mount are exchanged only between your device and your server (and, for "mount from URL", between your KVM and the URL you enter). We do not receive, record or store any of it.</p>
 <p>If you sign in to JetKVM Cloud and connect that way, JetMirror uses JetKVM Cloud to list your Cloud devices and to set up the session (signalling). The live video and input are still encrypted with WebRTC. They go to your KVM where they can, but they may be relayed through a relay service that JetKVM Cloud provides if a direct path is not available. We do not receive, record or store the video or input. JetKVM Cloud, and any relay service, may see connection data such as IP addresses, and the relay may carry the encrypted media. Their privacy policies apply.</p>
 <p>If you use Tailscale, that connection is provided by Tailscale Inc. under your own Tailscale account and its privacy policy. If you enter a Tailscale auth key in JetMirror, it is sent directly to your KVM and is not stored or logged by the App.</p>
 <h2>5. Data we do receive</h2>
@@ -181,9 +183,9 @@
 </ul>
 <p>"Linked" and "not linked" are Apple's label terms. This data is still personal data under UK law where it is personal data, and this policy applies to it.</p>
 <h2>7. Local network permission</h2>
-<p>iOS asks for Local Network permission so JetMirror can find KVMs via Bonjour and connect to them. This is used only for that purpose and nothing is sent to us.</p>
+<p>iOS asks for Local Network permission so JetMirror can find servers (KVM, RDP, and VNC) via Bonjour, send Wake-on-LAN packets, and connect directly to them. This is used only for that purpose and nothing is sent to us.</p>
 <h2>8. Who we share data with</h2>
-<p>For crash reports and purchases, only the processors above (Google, for Firebase Crashlytics, and RevenueCat) and Apple. If you sign in to JetKVM Cloud, the App sends your session and connection requests to JetKVM Cloud, and related data may be processed by Google (sign-in) and by a relay service, as independent providers of that service — not as our processors. We may also disclose information if the law requires it. We never sell personal data.</p>
+<p>For crash reports and purchases, only the processors above (Google, for Firebase Crashlytics, and RevenueCat) and Apple. If you enable iCloud Sync, your saved server addresses, routes, and input preferences (and, if opted in, saved device passwords) are stored in your private Apple iCloud account under Apple's privacy policy — we never receive or have access to that data. If you sign in to JetKVM Cloud, the App sends your session and connection requests to JetKVM Cloud, and related data may be processed by Google (sign-in) and by a relay service, as independent providers of that service — not as our processors. We may also disclose information if the law requires it. We never sell personal data.</p>
 <h2>9. International transfers</h2>
 <p>Google and RevenueCat may process data in the United States and other countries outside the UK. When personal data leaves the UK we rely on:</p>
 <ul>
@@ -198,7 +200,7 @@
 <h2>11. Children</h2>
 <p>JetMirror is a technical tool and is not directed at children under 13. We do not knowingly collect children's personal data.</p>
 <h2>12. Security</h2>
-<p>Passwords are protected by the iOS Keychain. App log lines are scrubbed on the device before any crash report is uploaded. Connections to RevenueCat and Firebase use TLS. Connections to your KVM use your own local network, Tailscale, or, if you choose it, JetKVM Cloud. Video and audio are encrypted by WebRTC, including when a TURN relay is used. Other local-network connections to a KVM (HTTP/WebSocket) may not be encrypted unless your KVM is configured for it, so use JetMirror on networks you trust. Cloud session cookies are stored in the iOS Keychain on this device only. </p>
+<p>Passwords are protected by the iOS Keychain ("this device only" by default, or in your private iCloud Keychain if you opt in). If you enable iCloud Sync, your saved server addresses, routes, and input preferences sync through your private Apple iCloud account using iCloud Key-Value Storage; FluidCast never has access to this data. App log lines are scrubbed on the device before any crash report is uploaded. Connections to RevenueCat and Firebase use TLS. Remote KVM, RDP, VNC, and Wake-on-LAN connections go directly over your own local network or VPN (such as Tailscale), or, if you choose it for KVM, through JetKVM Cloud. Video and audio for KVM sessions are encrypted by WebRTC, including when a TURN relay is used. Other local-network connections (such as unencrypted HTTP/WebSocket, VNC, or RDP depending on your server settings) may not be encrypted unless your server is configured for it, so use JetMirror on networks you trust. Cloud session cookies are stored in the iOS Keychain on this device only.</p>
 <h2>13. Changes</h2>
 <p>We'll update this page if the App's data handling changes and change the "Last updated" date. Significant changes will also be noted in the App Store release notes.</p>
 <h2>14. Contact</h2>
