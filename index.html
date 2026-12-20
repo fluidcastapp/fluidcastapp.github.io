@@ -456,8 +456,8 @@
             .feat-card.bento-lg { grid-column: span 1; }
         }
 
-        /* Cyber Monday 2026 — remove this block after 1 December 2026 */
-        .cm-banner {
+        /* Christmas Sale 2026 — remove this block after 1 January 2027 */
+        .xmas-banner {
             position: fixed;
             top: 64px;
             left: 0;
@@ -467,25 +467,27 @@
             text-align: center;
             text-decoration: none;
             color: #fff;
-            background: linear-gradient(90deg, #1E4FE0 0%, #1ABCD8 100%);
+            background: linear-gradient(90deg, #991B1B 0%, #B91C1C 45%, #166534 100%);
+            border-bottom: 1px solid rgba(245, 197, 66, 0.45);
             padding: 10px 20px;
             font-size: 14.5px;
             line-height: 1.45;
             font-weight: 600;
         }
-        .cm-banner strong { font-weight: 800; }
-        .cm-banner[hidden] { display: none !important; }
-        body.has-cm-banner .hero { padding-top: 188px; }
+        .xmas-banner strong { font-weight: 800; color: #FDE68A; }
+        .xmas-banner:hover { filter: brightness(1.06); color: #fff; }
+        .xmas-banner[hidden] { display: none !important; }
+        body.has-xmas-banner .hero { padding-top: 188px; }
         @media (max-width: 900px) {
-            body.has-cm-banner .hero { padding-top: 176px; }
+            body.has-xmas-banner .hero { padding-top: 176px; }
         }
         @media (max-width: 600px) {
-            body.has-cm-banner .hero { padding-top: 220px; }
+            body.has-xmas-banner .hero { padding-top: 220px; }
         }
     </style>
     <script type="module" src="https://get.microsoft.com/badge/ms-store-badge.bundled.js"></script>
 </head>
-<body class="has-cm-banner">
+<body class="has-xmas-banner">
     <!-- Easter Sale Popup -->
     <div id="easter-popup">
         <div class="easter-popup-content">
@@ -565,9 +567,9 @@
         </nav>
     </header>
 
-    <!-- Cyber Monday 2026 — remove this banner after 1 December 2026 -->
-    <a class="cm-banner" id="cm-banner" href="cyber-monday.html">
-        <strong>Cyber Monday:</strong> 60% off the first year of Annual and Lifetime with the codes on the sale page. All Cyber Monday, wherever you are. Ends Tuesday 1 December 2026 at 11:59 GMT (UTC).
+    <!-- Christmas Sale 2026 — remove this banner after 1 January 2027 -->
+    <a class="xmas-banner" id="xmas-banner" href="christmas.html">
+        🎄 <strong>Christmas Sale:</strong> 50% off Lifetime Pro with code <strong>XMAS2026LT</strong> (applied at paywall on Android). Ends 1 January 2027 →
     </a>
 
     <!-- Hero -->
@@ -1100,14 +1102,14 @@
       </div>
     </div>
     <script>
-        // Hide the Cyber Monday banner once the sale ends (11:59 GMT, 1 December 2026).
+        // Hide the Christmas Sale banner once the sale ends (23:59 GMT, 1 January 2027).
         (function () {
-            var end = Date.parse('2026-12-01T11:59:00Z');
-            var banner = document.getElementById('cm-banner');
+            var end = Date.parse('2027-01-01T23:59:00Z');
+            var banner = document.getElementById('xmas-banner');
             function updateBanner() {
                 if (!banner || Date.now() < end) return;
                 banner.hidden = true;
-                document.body.classList.remove('has-cm-banner');
+                document.body.classList.remove('has-xmas-banner');
             }
             updateBanner();
             setInterval(updateBanner, 30000);
