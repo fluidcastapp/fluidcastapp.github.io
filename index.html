@@ -455,39 +455,10 @@
             .bento { grid-template-columns: 1fr; }
             .feat-card.bento-lg { grid-column: span 1; }
         }
-
-        /* Christmas Sale 2026 — remove this block after 1 January 2027 */
-        .xmas-banner {
-            position: fixed;
-            top: 64px;
-            left: 0;
-            right: 0;
-            z-index: 999;
-            display: block;
-            text-align: center;
-            text-decoration: none;
-            color: #fff;
-            background: linear-gradient(90deg, #991B1B 0%, #B91C1C 45%, #166534 100%);
-            border-bottom: 1px solid rgba(245, 197, 66, 0.45);
-            padding: 10px 20px;
-            font-size: 14.5px;
-            line-height: 1.45;
-            font-weight: 600;
-        }
-        .xmas-banner strong { font-weight: 800; color: #FDE68A; }
-        .xmas-banner:hover { filter: brightness(1.06); color: #fff; }
-        .xmas-banner[hidden] { display: none !important; }
-        body.has-xmas-banner .hero { padding-top: 188px; }
-        @media (max-width: 900px) {
-            body.has-xmas-banner .hero { padding-top: 176px; }
-        }
-        @media (max-width: 600px) {
-            body.has-xmas-banner .hero { padding-top: 220px; }
-        }
     </style>
     <script type="module" src="https://get.microsoft.com/badge/ms-store-badge.bundled.js"></script>
 </head>
-<body class="has-xmas-banner">
+<body>
     <!-- Easter Sale Popup -->
     <div id="easter-popup">
         <div class="easter-popup-content">
@@ -566,11 +537,6 @@
             </ul>
         </nav>
     </header>
-
-    <!-- Christmas Sale 2026 — remove this banner after 1 January 2027 -->
-    <a class="xmas-banner" id="xmas-banner" href="christmas.html">
-        🎄 <strong>Christmas Sale:</strong> 50% off Lifetime Pro with code <strong>XMAS2026LT</strong> (applied at paywall on Android). Ends 1 January 2027 →
-    </a>
 
     <!-- Hero -->
     <section class="hero">
@@ -1101,19 +1067,5 @@
         </div>
       </div>
     </div>
-    <script>
-        // Hide the Christmas Sale banner once the sale ends (23:59 GMT, 1 January 2027).
-        (function () {
-            var end = Date.parse('2027-01-01T23:59:00Z');
-            var banner = document.getElementById('xmas-banner');
-            function updateBanner() {
-                if (!banner || Date.now() < end) return;
-                banner.hidden = true;
-                document.body.classList.remove('has-xmas-banner');
-            }
-            updateBanner();
-            setInterval(updateBanner, 30000);
-        })();
-    </script>
 </body>
 </html>
